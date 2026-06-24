@@ -260,4 +260,30 @@ INSERT INTO public.web_navigation (
 );
 
 
-
+INSERT INTO public.web_navigation (
+    name,
+    title,
+    content,
+    detail,
+    url,
+    image_url,
+    thumbnail_url,
+    collection_time,
+    tag_name,
+    website_data,
+    star_rating,
+    category_name
+) VALUES (
+    'Remio',
+    'Remio: Local-First AI Personal Knowledge Base',
+    'Local-first AI personal knowledge base for files, webpages, recordings, emails, chat history, images, and notes.',
+    'Remio is a local-first AI personal knowledge base desktop app. It parses files, webpages, recordings, emails, chat history, images, and notes into local indexes and vectors, helping users retrieve focused personal context faster than repeated file searching or whole-document prompt loading.',
+    'https://remio.ai/',
+    'https://www.google.com/s2/favicons?domain=remio.ai&sz=128',
+    'https://www.google.com/s2/favicons?domain=remio.ai&sz=128',
+    now(),
+    'AI, Knowledge Base, Productivity, Local-First',
+    NULL,
+    0,
+    'Productivity'
+);
